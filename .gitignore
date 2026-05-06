@@ -1,0 +1,15 @@
+# Virtual Environment
+venv_lab/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Data files (προαιρετικό - αν δεν θες να ανεβάσεις το CSV στο GitHub)
+data/
